@@ -61,4 +61,4 @@ Output will be compiled to `bin\Release\CenterSnap.exe`.
 
 - **Website:** [tecnobits.net](https://tecnobits.net/)
 - **Support the project:** [Buy me a coffee on Ko-fi](https://ko-fi.com/tecnobits)
-- **License:** [MIT License](LICENSE) — © 2026 Marco Velarde (tecnobits.net)
+- **License:** [MIT License](LICENSE) — © 2026 tecnobits.net
