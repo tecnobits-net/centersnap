@@ -1,0 +1,17 @@
+## Visual Studio / .NET / C#
+.vs/
+bin/
+obj/
+out/
+release/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+*.pdb
+*.log
+*.tmp
+*.zip
+settings.ini
